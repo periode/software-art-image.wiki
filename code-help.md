@@ -1,5 +1,3 @@
-# code help
-
 ## table of contents
 - [week 1 - intro](#intro)
 - [week 2 - rules](#rules)
