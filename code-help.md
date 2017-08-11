@@ -1,4 +1,4 @@
-# labs
+# code help
 
 ## table of contents
 - [week 1 - intro](#intro)
