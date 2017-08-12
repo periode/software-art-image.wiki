@@ -72,3 +72,7 @@ this is a list of software artists for your inspiration. feel free to add anyone
 - [anika hirt](http://anika.deadbeat.cc/)
 - [rebecca allen](http://www.rebeccaallen.com/home)
 - [camella dae-un kim](http://camelladaeunkim.com/)
+- [william ngan](http://www.metaphorical.net/)
+- [robert hodgin](http://roberthodgin.com/)
+- [levitated](http://levitated.net/)
+- [jared tarbell](http://www.complexification.net/gallery/)
