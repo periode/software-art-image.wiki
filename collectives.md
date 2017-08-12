@@ -11,3 +11,4 @@ this is a list of organizations, festivals and publications related to software 
 - [runme](http://runme.org)
 - [rhizome](http://http://rhizome.org/)
 - [newmediaart.eu](http://www.newmediaart.eu/)
+- [whitney.org](http://whitney.org/Exhibitions/Artport/Commissions/SunriseSunset)
