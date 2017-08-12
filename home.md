@@ -2,8 +2,7 @@
 
 [full syllabus](https://pierredepaz.net/data/syllabyus_sai.pdf)
 
-- [labs](https://github.com/pierredepaz/software-art-image/wiki/labs)
-- [lectures](https://github.com/pierredepaz/software-art-image/wiki/lectures)
+- [schedule](https://github.com/pierredepaz/software-art-image/wiki/schedule)
 - [homework](https://github.com/pierredepaz/software-art-image/wiki/homework)
 - [assignments](https://github.com/pierredepaz/software-art-image/wiki/assignments)
 - [artists](https://github.com/pierredepaz/software-art-image/wiki/artists)
