@@ -12,3 +12,7 @@ this is a list of organizations, festivals and publications related to software 
 - [rhizome](http://http://rhizome.org/)
 - [newmediaart.eu](http://www.newmediaart.eu/)
 - [whitney.org](http://whitney.org/Exhibitions/Artport/Commissions/SunriseSunset)
+- [eyebeam](http://http://eyebeam.org/)
+- [bell labs](http://techchannel.att.com/play-video.cfm/2011/4/22/AT%26T-Archives-Incredible-Machine)
+- [iota center](http://iotacenter.org/)
+- [design media arts @ ucla](http://dma.ucla.edu/)
