@@ -6,12 +6,34 @@
 - [final assignment - final](#final)
 
 ---
+---
 
 ### still
 #### due 09.19
-
-### rules
+- create a series of still images
+- grading will rely on
+- - **shapes**: do your images represent a balance/a dynamic? why did you choose this/these shape/s? how did you draw it/them?
+- - **color**: what feeling are your colors supposed to convey? are they deliberately dissonant or consonant? what medium did you decide to display it on?
+- - **rules**: what is/are the rule/s that you decided upon to make this series? how obvious are they?
+what is the input? how much/little diversity does it offer?
+- - **write-up**: explain your creative process, your inspirations and your decision to stop at a certain point and decide that this was going to be the final piece.
+---
+### motion
 #### due 10.05
-
+- create an animation
+- grading will rely on
+- - **shapes/color**: is your image visually pleasing? how does the shape of the image relate with its colors? i there intended harmony or discord?
+- - **r/evolution**: what kind of r/evolution is your piece based on (repetitive/random/semi-random/etc.)? what makes it move? what is the progression of the piece?
+- - **concept**: what is the conceptual component of your piece? what idea does it represent? how accessible is that idea from a purely visual standpoint?
+- - **write-up**: explain your creative process, your inspirations and your decision to stop at a certain point and decide that this was going to be the final piece.
+---
 ### final
 #### 10.19
+- create a piece of software art
+- grading is based on the combined rubrics of both *still* and *motion*
+- - **shapes**
+- - **colors**
+- - **rules**
+- - **concept**
+- - **motion** (optional)
+- - **write-up**
