@@ -23,7 +23,7 @@ this is a list of software artists for your inspiration. feel free to add anyone
 - josé maría yturralde
 - aldo giorgini
 - véra molnar
-- lillian f. schwartz
+- [lillian f. schwartz](http://lillian.com/)
 - roman verostko
 - ben laposky
 - manfred mohr
@@ -54,7 +54,17 @@ this is a list of software artists for your inspiration. feel free to add anyone
 - [marius watz](http://http://mariuswatz.com/)
 - [jer thorp](http://blog.blprnt.com/)
 - [stephanie posavec](http://www.stefanieposavec.co.uk/personal/#/writing-without-words/)
-- [patricia shiu](http://patshiu.org)
+- [pat shiu](http://patshiu.com)
+- [dave whyte](https://beesandbombs.tumblr.com/)
+- [ryoji ikeda](http://www.ryojiikeda.com/)
+- [christine love](http://scoutshonour.com/digital/)
+- [paolo perdercini](http://www.molleindustria.org/)
+- [kyle mcdonald](http://kylemcdonald.net/)
+- [lauren mccarthy](http://lauren-mccarthy.com/)
+- [paolo cirio](https://paolocirio.net/)
+- [cory archangel](http://lillian.com/)
+- [suyra mattu](http://www.suryamattu.com/)
+- [sam lavigne](http://lav.io/)
 - [alexis dragulescu](http://sq.ro/)
 - [takuya hosogane](http://www.hsgn.tk/)
 - [vusik](http://www.vusik.net/)
