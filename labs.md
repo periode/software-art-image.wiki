@@ -1,6 +1,4 @@
-# labs
-
-## table of contents
+## schedule
 - [week 1 - intro](#intro)
 - [week 2 - rules](#rules)
 - [week 3 - color](#color)
