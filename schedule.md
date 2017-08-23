@@ -25,6 +25,8 @@
 ---
 ### color and shape
 #### 09.12 - lab
+- the bauhaus
+- abstract and expressionist art
 - digital color
 - digital shapes
 - printing color
@@ -42,7 +44,8 @@
 
 #### 09.19 - lab
 - **critique**
-- introduction to motion art
+- kinetic art
+- animation art
 
 ---
 ### motion
