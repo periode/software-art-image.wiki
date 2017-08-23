@@ -1,7 +1,7 @@
 ## schedule
 - [week 1 - intro](#intro)
-- [week 2 - rules](#rules)
-- [week 3 - color](#color)
+- [week 2 - color](#color-and-shape)
+- [week 3 - rules](#rules)
 - [week 4 - motion](#motion)
 - [week 5 - concept](#concept)
 - [week 6 - glitch](#glitch)
@@ -23,21 +23,22 @@
 - bell labs
 
 ---
-### rules
+### color and shape
 #### 09.12 - lab
-- randomness and chance in the arts
-- intro to randomness in computing
-- intro to noise
+- digital color
+- digital shapes
+- printing color
 
 #### 09.14 - lecture
 - rule-based artworks
 - generative art
 
 ---
-### color and shape
+### rules
 #### 09.16 - lecture
-- color spaces
-- printing color
+- randomness and chance in the arts
+- intro to randomness in computing
+- intro to noise
 
 #### 09.19 - lab
 - **critique**
@@ -52,6 +53,7 @@
 
 #### 09.28 - lecture
 - overview of modern animation and special effects
+- work session
 
 
 ---
