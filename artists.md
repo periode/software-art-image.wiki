@@ -84,3 +84,4 @@ this is a list of software artists for your inspiration. feel free to add anyone
 - [paolo cirio](https://paolocirio.net/)
 - [cory archangel](http://lillian.com/)
 - [joanie lemercier](http://joanielemercier.com/)
+- [pascal dombis](http://dombis.com/)
