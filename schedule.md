@@ -10,48 +10,57 @@
 ---
 ---
 
-### intro
+## intro
 
-- what is computer art, hiroshi kawano
-- computer and the visual arts, noll
-- a tool is a tool, pamela z
+#### readings
+
+- [what is computer art?](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/hiroshi_art.pdf), hiroshi kawano, 1975.
+- [computer and the visual arts](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/noll_computers_visualarts.pdf), a. michael noll, 1966.
+- [a tool is a tool](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/z_tool.pdf), pamela z, 1998.
 
 #### 09.05 - lab
 - housekeeping
-- intro to software art
-- intro to c++
+- intro to digital art
 - intro to openframeworks
 - sketching
 
 #### 09.07 - lecture
-- early computer art (1950-1970)
+- early computer art (1950-1970) across the world
 - bell labs
+- stuttgart school
 
 ---
-### color and shape
+## color and shape
 
-- line, vera molnar
-- point, wassily kandinsky
-- interaction of color, albers
-- carolyn kane, color
+#### readings
+- [solo for a black stroke](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/molnar_line.pdf), vera molnar, 1997.
+- [point](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/kandinsky_line.pdf), wassily kandinsky, 1926.
+- interaction of color, josef albers, 1963.
+- [the propaganda of pantone: color and subcultural sublimation](https://www.lokidesign.net/journal/2016/2/22/the-propaganda-of-pantone-colour-and-subcultural-sublimation), kevin lo, 2016.
 
 #### 09.12 - lab
 - the bauhaus
 - abstract and expressionist art
 - digital color
-- digital shapes
-- printing color
+- paths and curves
 
 #### 09.14 - lecture
-- rule-based artworks
-- generative art
+- printing code
+- randomness in computing
+- noise
 
 ---
-### rules
+## rules
+
+#### readings
+
+- [rhetorics of fate](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/suttonsmith_fate.pdf), brian sutton-smith, 2001.
+- [generator: the value of software art](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/suttonsmith_fate.pdf), geoff cox, 2002.
+- [art, emergence and the computational sublime](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/mccomarck_computationalsublime.pdf), jon mccormack and alan dorin, 2001.
+
 #### 09.16 - lecture
-- randomness and chance in the arts
-- intro to randomness in computing
-- intro to noise
+- randomness and uncertainty
+- fate and chance
 
 #### 09.19 - lab
 - **critique**
@@ -59,11 +68,18 @@
 - animation art
 
 ---
-### motion
+## motion
+
+#### readings
+- [oscillons: electronic abstractions](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/laposky_abstractions.pdf), ben laposky, 1969.
+- [the joy of movement](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/engel_movement.pdf), jules engel, unpublished typescript.
+- [digital harmony of sound and light](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/alves_harmony.pdf), bill alves, 2005.
+- [audiovisual software art: a partial history](http://www.flong.com/texts/essays/see_this_sound_old/), golan levin, 2009.
+
 #### 09.26 - lab
-- time in motion
 - experimental animation
-- time in software
+- visual music
+- transmutability of data
 
 #### 09.28 - lecture
 - overview of modern animation and special effects
@@ -71,10 +87,16 @@
 
 
 ---
-### concept
+## concept
+
+#### readings
+- [sentences on conceptual art](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/lewitt_conceptual.pdf), sol lewitt, 1969.
+- [art in the information age](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/shanken_information.pdf), edward a. shanken, 2002.
+- [art against information](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/whitehall_againstinformation.pdf), mitchell whitehall, 2008.
+
 #### 10.03 - lab
-- conceptual art and artists
-- data art and artists
+- conceptual art
+- data art
 - loading data in OF
 
 #### 10.05 - lecture
@@ -82,6 +104,11 @@
 
 ---
 ### glitch
+
+- [the glitch moment](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/memkman_moment.pdf), rosa menkman, 2002.
+- [noise: the political economy of music](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/attali_noise.pdf), jacques attali, 1985.
+- [aesthetics of the error: media art, the machine, the unforeseen and the event](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/barker_error.pdf), tim barker, 2011.
+
 #### 10.10 - lab
 - crack
 - exploit
@@ -93,8 +120,13 @@
 
 ---
 ### further
+
+- something about net art
+- something about code art
+
 #### 10.17 - lab
 - net art
+- source code
 - digital artworks
 - digital artworld
 
