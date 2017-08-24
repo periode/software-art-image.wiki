@@ -90,3 +90,4 @@ this is a list of software artists for your inspiration. feel free to add anyone
 - [brian evans](http://www.lightspace.com/academic/index.htm)
 - [angela ferraiolo](http://littleumbrellas.net/)
 - [cynthia beth rubin](http://cbrubin.net/)
+- [constant dullaart](http://constantdullaart.com/%E2%9C%8A%E2%98%94%E2%98%81%E2%98%81%E2%98%81%E2%98%A0%E2%9B%94%E2%98%81%E2%98%81%E2%98%81%E2%8F%B3%E2%98%94%E2%9A%A0%E2%98%81%E2%98%81%E2%9B%94%E2%8F%B3%E2%98%A0%E2%98%81%E2%98%81%E2%98%81%E2%98%81%E2%98%81%F0%9F%92%A3%E2%9C%8A%F0%9F%8F%BE/)
