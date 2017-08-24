@@ -10,6 +10,7 @@ this is a list of software artists for your inspiration. feel free to add anyone
 - donald judd
 - françois morellat
 - andré lemonnier
+- yvaral
 
 ---
 ### early software
