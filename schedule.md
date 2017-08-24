@@ -14,7 +14,7 @@
 
 #### readings
 
-- [what is computer art?](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/hiroshi_art.pdf), hiroshi kawano, 1975.
+- [what is computer art?](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/kawano_art.pdf), hiroshi kawano, 1975.
 - [computer and the visual arts](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/noll_computers_visualarts.pdf), a. michael noll, 1966.
 - [a tool is a tool](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/z_tool.pdf), pamela z, 1998.
 
@@ -34,7 +34,7 @@
 
 #### readings
 - [solo for a black stroke](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/molnar_line.pdf), vera molnar, 1997.
-- [point](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/kandinsky_line.pdf), wassily kandinsky, 1926.
+- [point](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/kandinsky_point.pdf), wassily kandinsky, 1926.
 - interaction of color, josef albers, 1963.
 - [the propaganda of pantone: color and subcultural sublimation](https://www.lokidesign.net/journal/2016/2/22/the-propaganda-of-pantone-colour-and-subcultural-sublimation), kevin lo, 2016.
 
@@ -55,8 +55,8 @@
 #### readings
 
 - [rhetorics of fate](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/suttonsmith_fate.pdf), brian sutton-smith, 2001.
-- [generator: the value of software art](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/suttonsmith_fate.pdf), geoff cox, 2002.
-- [art, emergence and the computational sublime](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/mccomarck_computationalsublime.pdf), jon mccormack and alan dorin, 2001.
+- [generator: the value of software art](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/cox_generator.pdf), geoff cox, 2002.
+- [art, emergence and the computational sublime](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/mccormack_computationalsublime.pdf), jon mccormack and alan dorin, 2001.
 
 #### 09.16 - lecture
 - randomness and uncertainty
@@ -105,7 +105,7 @@
 ---
 ### glitch
 
-- [the glitch moment](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/memkman_moment.pdf), rosa menkman, 2002.
+- [the perception of glitch](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/menkman_glitch.pdf), rosa menkman, 2002.
 - [noise: the political economy of music](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/attali_noise.pdf), jacques attali, 1985.
 - [aesthetics of the error: media art, the machine, the unforeseen and the event](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/barker_error.pdf), tim barker, 2011.
 
