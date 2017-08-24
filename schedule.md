@@ -5,7 +5,7 @@
 - [week 4 - motion](#motion)
 - [week 5 - concept](#concept)
 - [week 6 - glitch](#glitch)
-- [week 7 - commercial](#commercial)
+- [week 7 - further](#further)
 
 ---
 ---
@@ -92,12 +92,11 @@
 - work on final piece
 
 ---
-### commercial
+### further
 #### 10.17 - lab
-- digital conservation
-- digital documentation
-- digital art business
-- artist statements
+- net art
+- digital artworks
+- digital artworld
 
 #### 10.19 - lecture
 - **critique**
