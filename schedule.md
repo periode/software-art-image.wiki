@@ -11,6 +11,11 @@
 ---
 
 ### intro
+
+- what is computer art, hiroshi kawano
+- computer and the visual arts, noll
+- a tool is a tool, pamela z
+
 #### 09.05 - lab
 - housekeeping
 - intro to software art
@@ -24,6 +29,12 @@
 
 ---
 ### color and shape
+
+- line, vera molnar
+- point, wassily kandinsky
+- interaction of color, albers
+- carolyn kane, color
+
 #### 09.12 - lab
 - the bauhaus
 - abstract and expressionist art
