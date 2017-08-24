@@ -85,3 +85,7 @@ this is a list of software artists for your inspiration. feel free to add anyone
 - [cory archangel](http://lillian.com/)
 - [joanie lemercier](http://joanielemercier.com/)
 - [pascal dombis](http://dombis.com/)
+- [simon biggs](http://littlepig.org.uk/)
+- [brian evans](http://www.lightspace.com/academic/index.htm)
+- [angela ferraiolo](http://littleumbrellas.net/)
+- [cynthia beth rubin](http://cbrubin.net/)
