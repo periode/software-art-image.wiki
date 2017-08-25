@@ -1,31 +1,16 @@
-## table of contents
-- [week 1 - intro](#intro)
-- [week 2 - rules](#rules)
-- [week 3 - color](#color)
-- [week 4 - motion](#motion)
-- [week 5 - concept](#concept)
-- [week 6 - glitch](#glitch)
-- [week 7 - commercial](#commercial)
+## openframeworks
 
----
+- ofCheatsheet
+- [ofDocumentation](http://www.openframeworks.cc/documentation/)
+- [ofBook](http://openframeworks.cc/ofBook/chapters/foreword.html)
+= [ofAddons](http://http://ofxaddons.com/)
+- [ofForums](https://forum.openframeworks.cc/) (highly suggest subscribing to updates + asking questions there)
+- classes in OpenFrameworks
+- [video tutorials](https://www.youtube.com/playlist?list=PL4neAtv21WOmrV8z9rSzL20QpdLU1zJLr)
+- [repo from 2-day workshop](https://github.com/benMcChesney/Open-Frameworks-Tutorials)
+- [tons of things from australia!](https://sites.google.com/site/ofauckland/)
 
-### intro
-#### 09.05
 
-### rules
-#### 09.12
+## general
 
-### color
-#### 09.19
-
-### motion
-#### 09.26
-
-### concept
-#### 10.03
-
-### glitch
-#### 10.10
-
-### commercial
-#### 10.17
+- [object-oriented emergence](https://manning-content.s3.amazonaws.com/download/1/bdc9665-8750-4d14-81ad-f215accbb898/GenArt-Sample-Chapter-6.pdf)
