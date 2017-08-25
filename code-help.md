@@ -3,7 +3,7 @@
 - ofCheatsheet
 - [ofDocumentation](http://www.openframeworks.cc/documentation/)
 - [ofBook](http://openframeworks.cc/ofBook/chapters/foreword.html)
-= [ofAddons](http://http://ofxaddons.com/)
+- [ofAddons](http://http://ofxaddons.com/)
 - [ofForums](https://forum.openframeworks.cc/) (highly suggest subscribing to updates + asking questions there)
 - classes in OpenFrameworks
 - [video tutorials](https://www.youtube.com/playlist?list=PL4neAtv21WOmrV8z9rSzL20QpdLU1zJLr)
