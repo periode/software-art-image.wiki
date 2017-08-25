@@ -121,14 +121,15 @@
 ---
 ### further
 
-- something about net art
-- something about code art
+- [softer side of art](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/wisniewski_softer.pdf), maciej wisniewski, 2006.
+- [ten theses on software art](http://cramer.pleintekst.nl/all/10_thesen_zur_softwarekunst/10_theses_about_software_art.html), florian cramer, 2003.
+- [on software, or the persistence of visual knowledge](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/chun_visual.pdf), wendy hui kyong chun, 2005.
 
 #### 10.17 - lab
 - net art
 - source code
+- commercial software
 - digital artworks
-- digital artworld
 
 #### 10.19 - lecture
 - **critique**
