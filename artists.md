@@ -11,6 +11,7 @@ this is a list of software artists for your inspiration. feel free to add anyone
 - françois morellat
 - andré lemonnier
 - yvaral
+- [herbert brün](http://herbertbrun.org/BrunGraphics.html)
 
 ---
 ### early software
