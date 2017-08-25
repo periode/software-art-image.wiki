@@ -87,7 +87,7 @@
 
 #### 09.28 - lecture
 [homework due](https://github.com/pierredepaz/software-art-image/wiki/homework#motion)
-- overview of computer animation
+- overview of computer animation and techniques
 - work session
 
 
