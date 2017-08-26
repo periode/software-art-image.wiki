@@ -22,7 +22,7 @@
 - housekeeping
 - intro to digital art
 - intro to openframeworks
-- sketching
+- **[OF]** setup, build, dimensions, header files, addons, community, basic drawing
 
 #### 09.07 - lecture
 [homework due](https://github.com/pierredepaz/software-art-image/wiki/homework#prelude)
@@ -45,13 +45,14 @@
 - the bauhaus
 - abstract and expressionist art
 - digital color
-- paths and curves
+- **[OF]** ofVertex, ofShape, ofPixels
 
 #### 09.14 - lecture
 [homework due](https://github.com/pierredepaz/software-art-image/wiki/homework#color-and-shape)
 - printing code
 - randomness in computing
 - noise
+- **[OF]** ofRandom, ofNoise, savingToPDF
 
 ---
 ## rules
@@ -63,13 +64,16 @@
 - [art, emergence and the computational sublime](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/mccormack_computationalsublime.pdf), jon mccormack and alan dorin, 2001.
 
 #### 09.16 - lecture
+[homework due](https://github.com/pierredepaz/software-art-image/wiki/homework#rules)
 - randomness and uncertainty
 - fate and chance
 
 #### 09.19 - lab
-[homework due](https://github.com/pierredepaz/software-art-image/wiki/homework#rules)
+- **[STILL](https://github.com/pierredepaz/software-art-image/wiki/assignments#still) CRITIQUE**
 - kinetic art
 - animation art
+
+- **[OF]** ofLerp, ofGetElapsedTime
 
 ---
 ## motion
@@ -81,10 +85,10 @@
 - [audiovisual software art: a partial history](http://www.flong.com/texts/essays/see_this_sound_old/), golan levin, 2009.
 
 #### 09.26 - lab
-- **[still](https://github.com/pierredepaz/software-art-image/wiki/assignments#still) critique**
 - experimental animation
 - visual music
 - transmutability of data
+- **[OF]** ofSound, shaders
 
 #### 09.28 - lecture
 [homework due](https://github.com/pierredepaz/software-art-image/wiki/homework#motion)
@@ -104,10 +108,10 @@
 [homework due](https://github.com/pierredepaz/software-art-image/wiki/homework#concept)
 - conceptual art
 - data art
-- loading data in OF
+- **[OF]** ofxJSON, ofxXML, ofLoadURL
 
 #### 10.05 - lecture
-- **[motion](https://github.com/pierredepaz/software-art-image/wiki/assignments#motion) critique**
+- **[MOTION](https://github.com/pierredepaz/software-art-image/wiki/assignments#motion) CRITIQUE**
 
 ---
 ## glitch
@@ -122,6 +126,7 @@
 - exploit
 - imperfection
 - codecs/file formats
+- **[OF]** more shaders
 
 #### 10.12 - lecture
 [homework due](https://github.com/pierredepaz/software-art-image/wiki/homework#glitch)
@@ -142,5 +147,5 @@
 - digital artworks
 
 #### 10.19 - lecture
-- **[final](https://github.com/pierredepaz/software-art-image/wiki/assignments#final) critique**
+- **[FINAL](https://github.com/pierredepaz/software-art-image/wiki/assignments#final) CRITIQUE**
 - class recap
