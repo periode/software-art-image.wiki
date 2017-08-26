@@ -29,6 +29,7 @@
 - early computer art (1950-1970) across the world
 - bell labs
 - stuttgart school
+- constructivism and op-art
 
 ---
 ## color and shape
