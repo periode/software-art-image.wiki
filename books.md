@@ -15,3 +15,7 @@ if you're interested in digging further in any of the topics mentioned, there ar
 #### code
 - software studies, matthew fuller, QA76.754
 - the visual mind II, michele emmer, MIT Press, N72.M3 V58
+
+#### design
+- generative design: visualize, program and create with processing, hartmut bohnhacker, N7433.8
+- programming interactivity, joshua noble, o'reilly, QA76.76.I59
