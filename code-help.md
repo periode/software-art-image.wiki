@@ -1,3 +1,8 @@
+## if you're stuck on something
+1. google it
+2. look on the openframeworks forum/on stackoverflow
+3. email me/come see me (i have an open-door policy!)
+
 ## openframeworks
 
 - ofCheatsheet
