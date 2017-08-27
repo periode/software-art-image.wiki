@@ -59,7 +59,7 @@
 
 #### readings
 
-- [rhetorics of fate](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/suttonsmith_fate.pdf), brian sutton-smith, 2001.
+- [10 print: random](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/10print_random.pdf), various authors, 2012.
 - [generator: the value of software art](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/cox_generator.pdf), geoff cox, 2002.
 - [art, emergence and the computational sublime](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/mccormack_computationalsublime.pdf), jon mccormack and alan dorin, 2001.
 
