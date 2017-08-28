@@ -103,3 +103,6 @@ this is a list of software artists for your inspiration. feel free to add anyone
 - [geraldine sarmiento](http://geraldinesarmiento.com/)
 - [lukasz karluk](http://codeoncanvas.cc/)
 - [colin sebestyen](http://www.movecraft.com/)
+- [amalia uhlman](http://www.newmuseum.org/exhibitions/view/amalia-ulman-excellences-perfections)
+- [olia lialina](http://art.teleportacia.org/olia.html)
+- [celia hampton](http://southardreid.com/exhibitions/detail/chat-random/)
