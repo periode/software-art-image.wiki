@@ -72,7 +72,6 @@
 - **[STILL](https://github.com/pierredepaz/software-art-image/wiki/assignments#still) CRITIQUE**
 - kinetic art
 - animation art
-
 - **[OF]** ofLerp, ofGetElapsedTime
 
 ---
@@ -85,13 +84,13 @@
 - [audiovisual software art: a partial history](http://www.flong.com/texts/essays/see_this_sound_old/), golan levin, 2009.
 
 #### 09.26 - lab
+[homework due](https://github.com/pierredepaz/software-art-image/wiki/homework#motion)
 - experimental animation
 - visual music
 - transmutability of data
 - **[OF]** ofSound, shaders
 
 #### 09.28 - lecture
-[homework due](https://github.com/pierredepaz/software-art-image/wiki/homework#motion)
 - overview of computer animation and techniques
 - work session
 
@@ -122,6 +121,7 @@
 - [aesthetics of the error: media art, the machine, the unforeseen and the event](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/barker_error.pdf), tim barker, 2011.
 
 #### 10.10 - lab
+[homework due](https://github.com/pierredepaz/software-art-image/wiki/homework#glitch)
 - crack
 - exploit
 - imperfection
@@ -129,7 +129,6 @@
 - **[OF]** more shaders
 
 #### 10.12 - lecture
-[homework due](https://github.com/pierredepaz/software-art-image/wiki/homework#glitch)
 - work on final piece
 
 ---
