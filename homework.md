@@ -49,7 +49,7 @@ all assignments must include:
 
 ---
 ### motion
-#### due 09.28
+#### due 09.26
 - using `ofGetElapsedTimeMillis()`, create a visual piece that lives through time.
 - use a screen capture software (such as [FRAPS](http://fraps.com) for windows, or quicktime for osx, or [xvdicap](https://sourceforge.net/projects/xvidcap/?SetFreedomCookie) for linux) to capture the output.
 - post the result on your blog, either as a .gif or as a video.
@@ -63,7 +63,7 @@ all assignments must include:
 
 ---
 ### glitch
-#### due 10.12
+#### due 10.10
 - find a digital file.
 - break it using a hex editor, one of Rosa Menkman's tools, or by messing with compression/enhancement algorithms.
 - what did the file loose? what did it gain?
