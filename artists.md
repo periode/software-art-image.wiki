@@ -53,7 +53,7 @@ this is a list of software artists for your inspiration. feel free to add anyone
 - [tania fraga](https://taniafraga.wordpress.com/)
 - [tim head](http://timhead.net/home.htm)
 - [syed reza ali](http://www.syedrezaali.com/)
-- [marius watz](http://http://mariuswatz.com/)
+- [marius watz](http://mariuswatz.com/)
 - [jer thorp](http://blog.blprnt.com/)
 - [stephanie posavec](http://www.stefanieposavec.co.uk/personal/#/writing-without-words/)
 - [pat shiu](http://patshiu.com)
