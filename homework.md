@@ -25,15 +25,8 @@ all assignments must include:
 - be ready to discuss why you chose them in class.
 
 ---
-### intro
-#### due 09.12
-- pick a work on [recode project](http://recodeproject.com/).
-- try to recreate the work in openframeworks.
-- post the results on your blog. what worked? what didn't? what did you learn?
-
----
 ### color and shape
-#### due 09.14
+#### due 09.12
 - go to page 48 of interaction of color.
 - pick a duality from the *first themes*, from the *more daring themes*, or from a duality you come up with.
 - represent that duality through **two** computer drawings, by putting the accent on the color.
@@ -44,11 +37,18 @@ all assignments must include:
 
 ---
 ### rules
+#### due 09.14
+- pick a work on [recode project](http://recodeproject.com/).
+- try to recreate the work in openframeworks.
+- post the results on your blog. what worked? what didn't? what did you learn?
+
+---
+### random
 #### due 09.19
-- describe (in plain english) an algorithm, clearly stating which parts of the algorithm are changeable (inputs).
-- implement that algorithm in OF.
-- change the value of the variables in order to obtain different outputs. multiply an input by 2, by 0.000000001, by 1000000000. what happens? can you make your algorithm accommodate any input? do you want to?
-- post the description and the result on your blog. 
+- implement an algorithm around a specific set of rules with no random element in it.
+- add an element of random.
+- add an element of noise.
+- post the three results, and comment on what you like and dislike about each. 
 
 ---
 ### motion
