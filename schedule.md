@@ -37,7 +37,7 @@
 #### readings
 - [solo for a black stroke](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/molnar_line.pdf), vera molnar, 1997.
 - [point](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/kandinsky_point.pdf), wassily kandinsky, 1926.
-- interaction of color, josef albers, 1963.
+- interaction of color, josef albers, 1963, chap. XVIII-XXV.
 - [the propaganda of pantone: color and subcultural sublimation](https://www.lokidesign.net/journal/2016/2/22/the-propaganda-of-pantone-colour-and-subcultural-sublimation), kevin lo, 2016.
 
 #### 09.12 - lab
