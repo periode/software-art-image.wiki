@@ -41,14 +41,14 @@
 - [the propaganda of pantone: color and subcultural sublimation](https://www.lokidesign.net/journal/2016/2/22/the-propaganda-of-pantone-colour-and-subcultural-sublimation), kevin lo, 2016.
 
 #### 09.12 - lab
-[homework due](https://github.com/pierredepaz/software-art-image/wiki/homework#intro)
+[homework due](https://github.com/pierredepaz/software-art-image/wiki/homework#color-and-shape)
 - the bauhaus
 - abstract and expressionist art
 - digital color
 - **[OF]** ofVertex, ofShape, ofPixels
 
 #### 09.14 - lecture
-[homework due](https://github.com/pierredepaz/software-art-image/wiki/homework#color-and-shape)
+[homework due](https://github.com/pierredepaz/software-art-image/wiki/homework#intro)
 - printing code
 - randomness in computing
 - noise
