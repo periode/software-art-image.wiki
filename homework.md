@@ -34,10 +34,13 @@ all assignments must include:
 ---
 ### color and shape
 #### due 09.14
-- find an image with interesting shapes.
-- using the `ofImage.getPixels()` method, change the colors of that image.
-- find at least three combinations that express different moods. You can multiply/divide the original color of the pixel/replace it by another color/overlay it with the color from another image/create cutouts of certain pixel regions/... 
-- post the results on your blog. what did you try to achieve? did it work? what are the different impressions of your processed images?
+- go to page 48 of interaction of color.
+- pick a duality from the *first themes*, from the *more daring themes*, or from a duality you come up with.
+- represent that duality through **two** computer drawings, by putting the accent on the color.
+- repeat step 2.
+- represent that second duality through **two** computer drawing, by using only black and white, and shapes.
+- repeat step 2.
+- represent that third duality through **two** computer drawings, using both shapes and colors.
 
 ---
 ### rules
