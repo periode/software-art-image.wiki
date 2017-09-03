@@ -16,7 +16,8 @@
 - - **color**: what feeling are your colors supposed to convey? are they deliberately dissonant or consonant? what medium did you decide to display it on?
 - - **rules**: what is/are the rule/s that you decided upon to make this series? how obvious are they?
 what is the input? how much/little diversity does it offer?
-- - **write-up**: explain your creative process, your inspirations and your decision to stop at a certain point and decide that this was going to be the final piece.
+- - **write-up**: explain your creative process, your inspirations and your decision to stop at a certain point. are you satisfied with the work (it's ok not to be)? did you achieve what you expected? did you end up somewhere unexpected?
+
 ---
 ### motion
 #### due 10.05
@@ -25,7 +26,8 @@ what is the input? how much/little diversity does it offer?
 - - **shapes/color**: is your image visually pleasing? how does the shape of the image relate with its colors? i there intended harmony or discord?
 - - **r/evolution**: what kind of r/evolution is your piece based on (repetitive/random/semi-random/etc.)? what makes it move? what is the progression of the piece?
 - - **concept**: what is the conceptual component of your piece? what idea does it represent? how accessible is that idea from a purely visual standpoint?
-- - **write-up**: explain your creative process, your inspirations and your decision to stop at a certain point and decide that this was going to be the final piece.
+- - **write-up**: explain your creative process, your inspirations and your decision to stop at a certain point. are you satisfied with the work (it's ok not to be)? did you achieve what you expected? did you end up somewhere unexpected?
+
 ---
 ### final
 #### 10.19
