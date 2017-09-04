@@ -1,9 +1,11 @@
 this is a list of organizations, festivals and publications related to software art. please feel free to expand it!
 
+#### main databases
 - [artist and computer](http://atariarchives.org/artist/)
 - [compart](http://dada.compart-bremen.de/)
 - [recode](recodeproject.com)
-
+---
+#### reviews, festivals, organisations
 - [eyeo](http://eyeofestival.com/)
 - [ars electronica](https://www.aec.at/news/)
 - [siggraph](http://www.siggraph.org/)
