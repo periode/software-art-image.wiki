@@ -16,7 +16,7 @@
 
 - [what is computer art?](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/kawano_art.pdf), hiroshi kawano, 1975.
 - [computer and the visual arts](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/noll_computers_visualarts.pdf), a. michael noll, 1966.
-- [a tool is a tool](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/z_tool.pdf), pamela z, 1998.
+- [a self-defining game for one player: on the nature of creativity and the possibility of creative computer programs](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/cohen_creativity.pdf), harold cohen, 2002.
 
 #### 09.05 - lab
 - housekeeping
