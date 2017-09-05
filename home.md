@@ -1,6 +1,6 @@
 # resources
 
-[full syllabus](https://pierredepaz.net/data/syllabyus_sai.pdf)
+[full syllabus](https://pierredepaz.net/data/syllabus_sai.pdf)
 
 - [schedule](https://github.com/pierredepaz/software-art-image/wiki/schedule)
 - [homework](https://github.com/pierredepaz/software-art-image/wiki/homework)
