@@ -15,6 +15,7 @@ if you're interested in digging further in any of the topics mentioned, there ar
 #### code
 - software studies, matthew fuller, QA76.754
 - the visual mind II, michele emmer, MIT Press, N72.M3 V58
+- form+code: in design, art and archtiecture, casey reas and others, princeton architectural press, online access
 
 #### design
 - generative design: visualize, program and create with processing, hartmut bohnhacker, N7433.8
