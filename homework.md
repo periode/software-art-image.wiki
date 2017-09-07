@@ -32,6 +32,9 @@ all assignments must include:
 - represent that duality through **two** computer drawings, by putting the accent on the color.
 - repeat step 2.
 - represent that second duality through **two** computer drawing, by using only black and white, and shapes.
+
+**optional**
+
 - repeat step 2.
 - represent that third duality through **two** computer drawings, using both shapes and colors.
 
