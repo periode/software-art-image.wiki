@@ -1,0 +1,1 @@
+- [week 1 - origins](https://docs.google.com/a/nyu.edu/presentation/d/1rGm5cL7FumkdALTMtt-VBM_gZfVE09LxpmK5nvYyQTA/edit?usp=sharing)
