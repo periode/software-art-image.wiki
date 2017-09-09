@@ -107,3 +107,4 @@ this is a list of software artists for your inspiration. feel free to add anyone
 - [olia lialina](http://art.teleportacia.org/olia.html)
 - [celia hampton](http://southardreid.com/exhibitions/detail/chat-random/)
 - [grégoire divaret](http://grgrdvrt.com/)
+- [matthew biederman](http://mbiederman.com/)
