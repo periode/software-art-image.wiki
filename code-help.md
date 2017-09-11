@@ -19,3 +19,5 @@
 ## general
 
 - [object-oriented emergence](https://manning-content.s3.amazonaws.com/download/1/bdc9665-8750-4d14-81ad-f215accbb898/GenArt-Sample-Chapter-6.pdf)
+- [color theory I](http://www.color-wheel-pro.com/color-theory-basics.html)
+- [color theory II](http://worqx.com/color/)
