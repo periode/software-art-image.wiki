@@ -9,10 +9,10 @@
 ---
 
 ### still
-#### due 09.19
+#### due 09.18
 - create a series of still images
 - grading will rely on
-- - **shapes**: do your images represent a balance/a dynamic? why did you choose this/these shape/s? how did you draw it/them?
+- - **shapes**: do your images represent a balance/a dynamic? why did you choose this/these shape/s? how did you draw it/them? what does it/do they evoke?
 - - **color**: what feeling are your colors supposed to convey? are they deliberately dissonant or consonant? what medium did you decide to display it on?
 - - **rules**: what is/are the rule/s that you decided upon to make this series? how obvious are they?
 what is the input? how much/little diversity does it offer?
