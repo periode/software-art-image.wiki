@@ -48,7 +48,7 @@
 - **[OF]** ofVertex, ofShape, ofPixels
 
 #### 09.14 - lecture
-[homework due](https://github.com/pierredepaz/software-art-image/wiki/homework#intro)
+
 - printing code
 - randomness in computing
 - noise
@@ -67,6 +67,8 @@
 [homework due](https://github.com/pierredepaz/software-art-image/wiki/homework#rules)
 - randomness and uncertainty
 - fate and chance
+
+#### 09.18 - prints due at 8am in the Cube space
 
 #### 09.19 - lab
 - **[STILL](https://github.com/pierredepaz/software-art-image/wiki/assignments#still) CRITIQUE**
