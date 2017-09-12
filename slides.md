@@ -1,1 +1,2 @@
 - [week 1 - origins](https://docs.google.com/a/nyu.edu/presentation/d/1rGm5cL7FumkdALTMtt-VBM_gZfVE09LxpmK5nvYyQTA/edit?usp=sharing)
+- [week 2 - color](https://docs.google.com/a/nyu.edu/presentation/d/1GP_7jizAgLdbp9z0gGTKxNAGHR10Uq2QUwnpJ6AI-Dg/edit?usp=sharing)
