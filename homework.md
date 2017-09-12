@@ -40,18 +40,10 @@ all assignments must include:
 
 ---
 ### rules
-#### due 09.14
+#### due 09.16
 - pick a work on [recode project](http://recodeproject.com/).
 - try to recreate the work in openframeworks.
 - post the results on your blog. what worked? what didn't? what did you learn?
-
----
-### random
-#### due 09.19
-- implement an algorithm around a specific set of rules with no random element in it.
-- add an element of random.
-- add an element of noise.
-- post the three results, and comment on what you like and dislike about each. 
 
 ---
 ### motion
