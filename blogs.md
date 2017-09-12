@@ -1,3 +1,8 @@
 - [luize](https://luizerieksta.tumblr.com/)
-- [mei](https://meiwu.tumblr.com/)
+- [mei](https://mei2885.tumblr.com/)
 - [xiuai](https://xiu-ai.tumblr.com/)
+- [reine](https://reinesoftwareart.tumblr.com)
+- [andrija](http://theaestheticsofnarcissism.wordpress.com/)
+- [arantza](https://arantzardzm.tumblr.com)
+- [ali](https://alialdhaheri96.tumblr.com)
+- mateo
