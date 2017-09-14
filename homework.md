@@ -41,9 +41,10 @@ all assignments must include:
 ---
 ### rules
 #### due 09.16
-- pick a work on [recode project](http://recodeproject.com/).
-- try to recreate the work in openframeworks.
-- post the results on your blog. what worked? what didn't? what did you learn?
+- design and implement a drawing, possibly taking inspiration from [ReCode](http://recodeproject.com) (if you've started working on it).
+- identify 5 variables that you can manipulate using ofxPanel and other GUI objects that we've looked at in class today.
+- save as PDF at least 5 different images, and give them different titles (which could range from a whole sentence to Untitled #1, etc.)
+- come to class prepared to discuss your output.
 
 ---
 ### motion
