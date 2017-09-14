@@ -80,7 +80,7 @@
 ## motion
 
 #### readings
-- [oscillons: electronic abstractions](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/laposky_abstractions.pdf), ben laposky, 1969.
+
 - [the joy of movement](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/engel_movement.pdf), jules engel, unpublished typescript.
 - [digital harmony of sound and light](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/alves_harmony.pdf), bill alves, 2005.
 - [audiovisual software art: a partial history](http://www.flong.com/texts/essays/see_this_sound_old/), golan levin, 2009.
@@ -119,7 +119,6 @@
 
 #### readings
 - [the perception of glitch](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/menkman_glitch.pdf), rosa menkman, 2002.
-- [noise: the political economy of music](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/attali_noise.pdf), jacques attali, 1985.
 - [aesthetics of the error: media art, the machine, the unforeseen and the event](https://github.com/pierredepaz/software-art-image/blob/master/assets/readings/required/barker_error.pdf), tim barker, 2011.
 
 #### 10.10 - lab
