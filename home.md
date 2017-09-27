@@ -8,5 +8,8 @@
 - [artists](https://github.com/pierredepaz/software-art-image/wiki/artists)
 - [collectives](https://github.com/pierredepaz/software-art-image/wiki/collectives)
 - [code help](https://github.com/pierredepaz/software-art-image/wiki/code-help)
-
 - [blogs](https://github.com/pierredepaz/software-art-image/wiki/blogs)
+
+---
+
+[performing robots](https://github.com/michaelshiloh/PerformingRobots)
