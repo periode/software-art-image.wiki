@@ -63,7 +63,7 @@ all assignments must include:
 ---
 ### glitch
 #### due 10.10
-- find a digital image.
+- take any image from your previous assignments (could be screenshot, or a pdf).
 - open it using a hex editor -[OSX](http://ridiculousfish.com/hexfiend/), [WIN](https://mh-nexus.de/en/hxd/).
 - replace/remove/add some of the hex code arbitrarily.
 - save the file and open it with a regular picture viewer.
