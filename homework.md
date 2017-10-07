@@ -63,6 +63,9 @@ all assignments must include:
 ---
 ### glitch
 #### due 10.10
-- find a digital file.
-- break it using a hex editor, one of Rosa Menkman's tools, or by messing with compression/enhancement algorithms.
-- what did the file loose? what did it gain?
+- find a digital image.
+- open it using a hex editor -[OSX](http://ridiculousfish.com/hexfiend/), [WIN](https://mh-nexus.de/en/hxd/).
+- replace/remove/add some of the hex code arbitrarily.
+- save the file and open it with a regular picture viewer.
+- repeat until you are satisfied with the output.
+- post it on your blog (no need to post the hexcodes). what did the file loose? what did it gain?
