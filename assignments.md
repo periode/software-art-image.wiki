@@ -29,13 +29,15 @@ what is the input? how much/little diversity does it offer?
 - - **write-up**: explain your creative process, your inspirations and your decision to stop at a certain point. are you satisfied with the work (it's ok not to be)? did you achieve what you expected? did you end up somewhere unexpected?
 
 ---
-### final
+### storytelling
 #### 10.19
 - create a piece of software art
+- make it so that you can control it live (either by pressing keys, moving your mouse, or using GUI)
+- over one to two minutes, tell a story by manipulating the visuals on the screen
 - grading is based on the combined rubrics of both *still* and *motion*
 - - **shapes**
 - - **colors**
 - - **rules**
 - - **concept**
-- - **motion** (optional)
+- - **story**
 - - **write-up**
