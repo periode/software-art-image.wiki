@@ -17,12 +17,12 @@
 [main website](https://github.com/michaelshiloh/PerformingRobots)
 
 ### student repositories
-[grace huang](https://github.com/thatgracehuang/Performing-Robots) - plastic armed robot
-[claire neel](https://github.com/ClaireNeel/Performing-Robotics) - rotating dancing robot
-[lateefa almazrooei](https://github.com/Lateefa/PerformingRobots) - lost robot with a screen
-[reine defranco](https://github.com/reineydays/reine-performing-robots) - magnet robots
-[jennifer huang](https://github.com/Hoyiki/PerformingRobots) - black eye robot
-[arb mehmeti](https://github.com/ArbMehmeti/Performing-Robots) - support robot
-[siba](https://github.com/siba987/Performing-Robots) - flower-giving robot
-[kate howard](https://github.com/kh2233/PerformingRobots) - high five robot
-[nahil memon]() - wanderer and navigator robot
+* [grace huang](https://github.com/thatgracehuang/Performing-Robots) - plastic armed robot
+* [claire neel](https://github.com/ClaireNeel/Performing-Robotics) - rotating dancing robot
+* [lateefa almazrooei](https://github.com/Lateefa/PerformingRobots) - lost robot with a screen
+* [reine defranco](https://github.com/reineydays/reine-performing-robots) - magnet robots
+* [jennifer huang](https://github.com/Hoyiki/PerformingRobots) - black eye robot
+* [arb mehmeti](https://github.com/ArbMehmeti/Performing-Robots) - support robot
+* [siba](https://github.com/siba987/Performing-Robots) - flower-giving robot
+* [kate howard](https://github.com/kh2233/PerformingRobots) - high five robot
+* [nahil memon]() - wanderer and navigator robot
