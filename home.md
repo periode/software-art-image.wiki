@@ -23,6 +23,6 @@
 * [reine defranco](https://github.com/reineydays/reine-performing-robots) - magnet robots
 * [jennifer huang](https://github.com/Hoyiki/PerformingRobots) - black eye robot
 * [arb mehmeti](https://github.com/ArbMehmeti/Performing-Robots) - support robot
-* [siba](https://github.com/siba987/Performing-Robots) - flower-giving robot
+* [siba siddique](https://github.com/siba987/Performing-Robots) - flower-giving robot
 * [kate howard](https://github.com/kh2233/PerformingRobots) - high five robot
 * [nahil memon]() - wanderer and navigator robot
