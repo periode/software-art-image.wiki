@@ -1,5 +1,5 @@
-* [week 1](#week-1)
-* [week 2](#week-2) -- CONCEPT PHASE
+* [week 1](#week-1) -- CONCEPT PHASE
+* [week 2](#week-2)
 * [week 3](#week-3)
 * [week 4](#week-4) -- INTERNAL ACTING
 * [week 5](#week-5) -- EXTERNAL ACTING
@@ -14,12 +14,12 @@
 
 * thursday - 11/02
 
+come into class with a strong concept that you have discussed with your collaborators. what is the main theme behind your vignette? what are some different ways that you can explore it?. you must provide **a moodboard**, as well as **sketches** and **preliminary research** as to how you're going to make it happen!
+
 
 ## week 2
 
 * tuesday - 11/07
-
-come into class with a strong concept that you have discussed with your collaborators. what is the main theme behind your vignette? what are some different ways that you can explore it?. you must provide **a moodboard**, as well as **sketches** and **preliminary research** as to how you're going to make it happen!
 
 * thursday - 11/09
 
