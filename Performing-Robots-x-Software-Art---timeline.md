@@ -14,7 +14,13 @@
 
 * thursday - 11/02
 
-come into class with a strong concept that you have discussed with your collaborators. what is the main theme behind your vignette? what are some different ways that you can explore it?. you must provide **a moodboard**, as well as **sketches** and **preliminary research** as to how you're going to make it happen!
+**both classes meet at 10:25am in C3-029 (IM Lab)**
+* come into class with a strong concept that you have discussed with your collaborators. what is the main theme behind your vignette? what are some different ways that you can explore it? what kind of story are you telling and how? what is the actor doing? what does the image look like? what does the text sound like?
+* * you're expected to show **a moodboard** (a collection of found images/text/videos that represent the overall atmosphere and feeling that you're aiming for)
+* * as well as **sketches** (drawings/prototypes/montages/drafts you've made *yourself*)
+* * and **preliminary research** (diagrams/pseudo-code on how you're going to make it happen)
+
+**each team will have between 5 and 7 minutes to present their concept, so try and make it as concise as possible!**
 
 
 ## week 2
