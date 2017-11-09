@@ -16,7 +16,7 @@
 
 
 [timeline](https://github.com/pierredepaz/software-art-image/wiki/Performing-Robots-x-Software-Art---timeline)
- / [main website](https://github.com/michaelshiloh/PerformingRobots)
+ / [creative constraints](https://github.com/pierredepaz/software-art-image/wiki/creative-constraints) / [main website](https://github.com/michaelshiloh/PerformingRobots)
 
 ### student samples
 * [grace huang](https://github.com/thatgracehuang/Performing-Robots) - plastic armed robot - [image](https://github.com/pierredepaz/software-art-image/blob/master/assets/resources/img/grace.JPG)
