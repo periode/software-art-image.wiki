@@ -12,5 +12,5 @@ The Robot Liberation Theater is a series of performances entirely generated thro
 * lost robot - ali and lateefa
 * spinning robot - arantza and reine
 * navigator and wanderer robots - luize and nahil
-* tourist robot - mei and shiba
+* tourist robot - mei and siba
 * love robot - grace and isabella
